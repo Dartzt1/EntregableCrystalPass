@@ -1,4 +1,4 @@
-@extends("Layouts.layout")
+@extends("layouts.layout")
 @section('title', 'Crystal Pass | Inicio')
 
 

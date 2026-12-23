@@ -1,4 +1,4 @@
-@extends("Layouts.layout")
+@extends("layouts.layout")
 @section('title', 'Crystal Pass | Contacto')
 <link rel="shortcut icon" type="image/x-icon" href="assets/images/x-icon/Logo Crystal.ico">
 
